@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@page {
+    size: A4;
+    margin: 10mm;
+}
+html, body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+#std_card {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    page-break-after: always;
+    max-width: 100%;
+}
+.heading {
+    display: flex;
+    text-align: left;
+}
+.img-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+    align-items: flex-start;
+    justify-items: left;
+    justify-content: left;
+    justify-self: left;
+}
+.card-img-top {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    width: 60mm;
+    height: 90mm;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 5px;
+    text-align: center;
+}
+.card-subtitle {
+    font-size: 1rem;
+    color: #555;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.card-head {
+    font-size: 1.25rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+.card-head strong {
+    color: #222;
+}
+.card-p {
+    font-size: 1rem;
+    color: #4f4f4f;
+    line-height: 1.6;
+    margin: 10px 10px;
+}
+.card-table {
+    border-collapse: collapse;
+    width: 100%;
+    p {
+        font-size: 16px;
+    }
+}
+
+.card-table th, .card-table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.card-table th {
+    background-color: #f2f2f2;
+}
+
+.head_info {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    p {
+        font-size: 16px;
+        font-weight: 900;
+    }
+}
+
+.card_ {
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: white;
+    border: 0.2px solid #d2d2d2;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
